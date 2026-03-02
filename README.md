@@ -2,7 +2,7 @@
 
 > Deploy LobeChat with 300+ AI models via Crazyrouter — Save 45% on API costs.
 
-[Crazyrouter](https://crazyrouter.com?ref=github) — One API key for all AI models.
+[Crazyrouter](https://crazyrouter.com?utm_source=github&utm_medium=github&utm_campaign=dev_community?ref=github) — One API key for all AI models.
 
 ## 💰 Price Comparison
 
@@ -20,7 +20,7 @@ docker run -d \
   --name lobechat \
   -p 3210:3210 \
   -e OPENAI_API_KEY=sk-your-crazyrouter-key \
-  -e OPENAI_PROXY_URL=https://crazyrouter.com/v1 \
+  -e OPENAI_PROXY_URL=https://crazyrouter.com?utm_source=github&utm_medium=github&utm_campaign=dev_community/v1 \
   lobehub/lobe-chat
 ```
 
@@ -36,7 +36,7 @@ services:
       - "3210:3210"
     environment:
       - OPENAI_API_KEY=sk-your-crazyrouter-key
-      - OPENAI_PROXY_URL=https://crazyrouter.com/v1
+      - OPENAI_PROXY_URL=https://crazyrouter.com?utm_source=github&utm_medium=github&utm_campaign=dev_community/v1
     restart: unless-stopped
 ```
 
@@ -45,7 +45,7 @@ services:
 2. Select **OpenAI**
 3. Set:
    - **API Key**: `sk-your-crazyrouter-key`
-   - **API Proxy URL**: `https://crazyrouter.com/v1`
+   - **API Proxy URL**: `https://crazyrouter.com?utm_source=github&utm_medium=github&utm_campaign=dev_community/v1`
 4. Add custom models: `claude-sonnet-4-20250514`, `claude-opus-4-20250514`
 
 ## 🎯 Recommended Models
@@ -78,7 +78,7 @@ A: Yes! Add Claude model IDs as custom models.
 A: `docker pull lobehub/lobe-chat && docker compose up -d`
 
 ## 🔗 Links
-- 🌐 [Crazyrouter](https://crazyrouter.com?ref=github)
+- 🌐 [Crazyrouter](https://crazyrouter.com?utm_source=github&utm_medium=github&utm_campaign=dev_community?ref=github)
 - 💬 [LobeChat](https://github.com/lobehub/lobe-chat)
 - 💬 [Telegram](https://t.me/crzrouter)
 
